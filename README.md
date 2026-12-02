@@ -119,7 +119,8 @@ Je peux t'aider sur ton projet open source pour :
 
 - 🧭 **[Am I doing this in prod ?](https://chromewebstore.google.com/detail/am-i-doing-this-in-prod/aoglejgecidnodkkogbgieidhmhjjnch)** ([code](https://github.com/floragc-octo/am-i-doing-this-in-prod)) : une extension Chrome et Firefox pour reconnaître ses environnements en un coup d'œil, co-développée avec Flora Guy-Coichard
 - 🔧 **[chrome-devtoools](https://github.com/LiquidITGuy/chrome-devtoools)** : les démos et la cheat sheet (FR/EN) de mon talk sur les DevTools
-- 🗣️ **[Intuitive Communication](https://github.com/LiquidITGuy/Intuitive-Communication-v2)** : une app open source pour aider les personnes ayant des difficultés d'élocution à communiquer
+- 🗣️ **[Intuitive Communication](https://github.com/LiquidITGuy/Intuitive-Communication-v2)** : une app open source pour aider les personnes ayant des difficultés d'élocution à communiquer (V3 en préparation)
+- 🔮 **[Mes futurs projets open source](PROJETS_FUTURS.md)** : ce sur quoi je travaille en ce moment, avant publication
 
 ### 🤝 Contributions publiques
 
