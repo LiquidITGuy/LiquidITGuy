@@ -39,12 +39,12 @@ Je peux t'aider sur ton projet open source pour :
 
 | Date | Événement | Lieu | Talk |
 | --- | --- | --- | --- |
-| 1ᵉʳ déc. 2026 · 15h30 | ☁️ **[Azur Tech Winter 2026](https://www.telecom-valley.fr/azurtechwinter/)** ([programme](https://www.telecom-valley.fr/wp-content/uploads/2026/10/Programme-Azur-Tech-Winter-2026.pdf)) | Sophia Antipolis · Campus SophiaTech | Chrome DevTools from Zero to Hero |
 | 14-16 janv. 2027 | ❄️ **[Snowcamp 2027](https://snowcamp.io/)** | Grenoble · [Alpexpo](https://snowcamp.io/alpexpo) | Chrome DevTools from Zero to Hero *(format Schuss)* |
 | 2 févr. 2027 | 🎓 **[Epitech Summit 2027](https://summit.epitech.eu/)** | Bordeaux | REX : codez moins, gérez plus, la nouvelle réalité des devs face à l'IA |
 | 2 févr. 2027 | 🎓 **[Epitech Summit 2027](https://summit.epitech.eu/)** | Bordeaux | Jurassic Code : moderniser 100k lignes de Django/jQuery grâce à l'IA |
 
 🤫 **Spoiler, en préparation :**
+- **Mon téléphone a bientôt 10 ans, et ce n'est pas lui qui décidera quand il meurt** *(conférence 45 min et format court 15 min)* : mon Galaxy S9+ de 2018, abandonné par Samsung en 2022, tourne sous Android 15 avec sa batterie d'origine. Six ans sous /e/OS, des mesures faites sur le téléphone, et comment les PWA aident à faire durer les smartphones
 - **Et si notre cerveau nous dupait ? L'effet placebo de l'IA sur la productivité des devs** : en 2015, j'ai promis à des utilisateurs une appli « 30 % plus rapide ». C'était la même. Ils ont été plus rapides. Et si l'IA, c'était pareil ?
 - **Les PWA à l'assaut des stores !** *(avec Théo Gautier)* : Google Play, Microsoft Store et App Store sans une ligne de code natif… en survivant à la règle 4.2 d'Apple et au jour où Apple a voulu retirer les PWA
 - un talk qui relie la **technique et l'UX**, notamment à travers le **DDD** *(avec Cécile Freyd-Foucault)*
@@ -53,7 +53,7 @@ Je peux t'aider sur ton projet open source pour :
 
 | Talk | Événements |
 | --- | --- |
-| **Chrome DevTools from Zero to Hero** | [Azur Tech Winter 2026](https://www.telecom-valley.fr/azurtechwinter/) *(à venir)* · Snowcamp 2027 *(à venir)* · [JUG Summer Camp 2026](https://www.youtube.com/watch?v=Xr1gn_x5was) 📺 · Web Days 2026 · [DevFest Dijon 2024](https://www.youtube.com/watch?v=NXQ2N5qEIr4) 📺 · [DevQuest 2024](https://www.youtube.com/watch?v=EmhR9xnAEFI) 📺 |
+| **Chrome DevTools from Zero to Hero** | Snowcamp 2027 *(à venir)* · [JUG Summer Camp 2026](https://www.youtube.com/watch?v=Xr1gn_x5was) 📺 · Web Days 2026 · [DevFest Dijon 2024](https://www.youtube.com/watch?v=NXQ2N5qEIr4) 📺 · [DevQuest 2024](https://www.youtube.com/watch?v=EmhR9xnAEFI) 📺 |
 | **Jurassic Code : moderniser 100k lignes de Django/jQuery grâce à l'IA** | Epitech Summit 2027 *(à venir)* · [Agile en Seine 2026](https://www.agileenseine.com/programme/jurassic-code-moderniser-100k-lignes-de-django-jquery-grace-a-lia/) · [Agile Tour Montpellier 2026](https://agiletourmontpellier.fr/le-programme-de-lagile-tour-montpellier-2026/) |
 | **REX : codez moins, gérez plus, la nouvelle réalité des devs face à l'IA** | Epitech Summit 2027 *(à venir)* · [Agile Tour Montpellier 2026](https://agiletourmontpellier.fr/le-programme-de-lagile-tour-montpellier-2026/) |
 | **PWA : la rolls des web apps mobile first** | [Riviera Dev 2021](https://2021.rivieradev.fr/application/fr%3Furl=%252Fsession%252F1022.html) · Everywhere Event 2020 |
